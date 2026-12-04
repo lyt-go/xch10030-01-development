@@ -8,6 +8,7 @@ from app.services.material_analysis import MaterialAnalysisService
 from app.services.restore_plan import RestorePlanService
 from app.services.restore_process import RestoreProcessService
 from app.services.restore_accept import RestoreAcceptService
+from app.services.rework_order import ReworkOrderService
 from app.services.env_monitor import EnvMonitorService
 from app.services.pest_control import PestControlService
 from app.services.exhibit_plan import ExhibitPlanService
@@ -28,6 +29,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "restore_plan": RestorePlanService(),
     "restore_process": RestoreProcessService(),
     "restore_accept": RestoreAcceptService(),
+    "rework_order": ReworkOrderService(),
     "env_monitor": EnvMonitorService(),
     "pest_control": PestControlService(),
     "exhibit_plan": ExhibitPlanService(),
